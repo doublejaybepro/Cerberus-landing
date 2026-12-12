@@ -311,7 +311,7 @@ function setLang(lang) {
   const priceNote = document.getElementById('en-price-note');
   if (priceNote) {
     const noteData = {
-      en: "* Subscription fee is charged on an annual basis, while all other items are one-off payments.<br>* Prices listed do not include VAT, import tax, or any other taxes applicable to shipment to the destination country.",
+      en: "* Subscription fee is charged on an annual basis, while all other items are one-off payments.<br>* Prices listed do not include VAT, import tax, or any other taxes applicable to shipment to the destination country.<br>* Quadpod: 650 USD for the Middle East and Latin America, 500 GBP for the UK.",
       fr: "* L'abonnement est facturé sur une base annuelle, tandis que tous les autres éléments sont des paiements uniques.<br>* Les prix indiqués ne comprennent pas la TVA, les taxes d'importation ni aucune autre taxe applicable à l'expédition vers le pays de destination.",
       de: "* Die Abonnementgebühr wird jährlich berechnet, alle anderen Posten sind Einmalzahlungen.<br>* Die angegebenen Preise verstehen sich ohne MwSt., Einfuhrsteuern oder sonstige Steuern, die beim Versand in das Zielland anfallen.",
       es: "* La cuota de suscripción se factura anualmente, mientras que el resto de los conceptos son pagos únicos.<br>* Los precios indicados no incluyen IVA, impuestos de importación ni ningún otro impuesto aplicable al envío al país de destino.",
@@ -409,8 +409,8 @@ function setLang(lang) {
     en: {
       camera_b:'2,000 USD', camera_w:'2,000 USD',
       sub_b:'1,000 USD', sub_w:'1,000 USD',
-      quad_b:'500 USD', quad_w:'500 USD',
-      total1:'3,000 USD', total2:'3,500 USD', total3:'500 USD'
+      quad_b:'600 USD', quad_w:'600 USD',
+      total1:'3,000 USD', total2:'3,600 USD', total3:'600 USD'
     },
     ja: {
       camera_b:'350,000円', camera_w:'350,000円',
@@ -427,8 +427,8 @@ function setLang(lang) {
     de: {
       camera_b:'2.000 €', camera_w:'2.000 €',
       sub_b:'1.000 €', sub_w:'1.000 €',
-      quad_b:'450 €', quad_w:'450 €',
-      total1:'3.000 €', total2:'3.450 €', total3:'450 €'
+      quad_b:'550 €', quad_w:'550 €',
+      total1:'3.000 €', total2:'3.550 €', total3:'550 €'
     },
     es: {
       camera_b:'2.000 €', camera_w:'2.000 €',
@@ -439,14 +439,14 @@ function setLang(lang) {
     it: {
       camera_b:'2.000 €', camera_w:'2.000 €',
       sub_b:'1.000 €', sub_w:'1.000 €',
-      quad_b:'500 €', quad_w:'500 €',
-      total1:'3.000 €', total2:'3.500 €', total3:'500 €'
+      quad_b:'550 €', quad_w:'550 €',
+      total1:'3.000 €', total2:'3.550 €', total3:'550 €'
     },
     pt: {
       camera_b:'2.000 €', camera_w:'2.000 €',
       sub_b:'1.000 €', sub_w:'1.000 €',
-      quad_b:'500 €', quad_w:'500 €',
-      total1:'3.000 €', total2:'3.500 €', total3:'500 €'
+      quad_b:'550 €', quad_w:'550 €',
+      total1:'3.000 €', total2:'3.550 €', total3:'550 €'
     }
   };
   const pd = priceData[lang] || priceData.en;
